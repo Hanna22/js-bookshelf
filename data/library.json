@@ -1,0 +1,256 @@
+[
+  {
+    "title": "The Alchemist",
+    "author": "Paulo Coelho",
+    "rating": 4,
+    "comment": ""
+  },
+  {
+    "title": "Atomic Habits",
+    "author": "James Clear",
+    "rating": 3,
+    "comment": ""
+  },
+  {
+    "title": "Beautiful World, Where Are You",
+    "author": "Sally Rooney",
+    "rating": 3,
+    "comment": ""
+  },
+  {
+    "title": "Cleopatra and Frankenstein",
+    "author": "Coco Mellors",
+    "rating": 4,
+    "comment": ""
+  },
+  {
+    "title": "The Compound",
+    "author": "Aisling Rawle",
+    "rating": 3,
+    "comment": ""
+  },
+  {
+    "title": "Conversations with Friends",
+    "author": "Sally Rooney",
+    "rating": 5,
+    "comment": ""
+  },
+  {
+    "title": "The Correspondent",
+    "author": "Virginia Evans",
+    "rating": 5,
+    "comment": ""
+  },
+  {
+    "title": "Daddy Issues: A Memoir",
+    "author": "Sofia Franklyn",
+    "rating": 5,
+    "comment": ""
+  },
+  {
+    "title": "The Defining Decade",
+    "author": "Meg Jay",
+    "rating": 5,
+    "comment": ""
+  },
+  {
+    "title": "The Diary of a Young Girl",
+    "author": "Anne Frank",
+    "rating": 3,
+    "comment": ""
+  },
+  {
+    "title": "Eleanor & Park",
+    "author": "Rainbow Rowell",
+    "rating": 3,
+    "comment": ""
+  },
+  {
+    "title": "Fallow",
+    "author": "Sarah Anderson",
+    "rating": 3,
+    "comment": ""
+  },
+  {
+    "title": "The Fault in Our Stars",
+    "author": "John Green",
+    "rating": 3,
+    "comment": ""
+  },
+  {
+    "title": "Fruit Fly",
+    "author": "Josh Silver",
+    "rating": 4,
+    "comment": ""
+  },
+  {
+    "title": "A Game of Thrones",
+    "author": "George R.R. Martin",
+    "series": "A Song of Ice and Fire #1",
+    "rating": 3,
+    "comment": ""
+  },
+  {
+    "title": "The Girl on the Train",
+    "author": "Paula Hawkins",
+    "rating": 4,
+    "comment": ""
+  },
+  {
+    "title": "Gone Girl",
+    "author": "Gillian Flynn",
+    "rating": 5,
+    "comment": ""
+  },
+  {
+    "title": "Happy Place",
+    "author": "Emily Henry",
+    "rating": 4,
+    "comment": ""
+  },
+  {
+    "title": "Harry Potter and the Goblet of Fire",
+    "author": "J.K. Rowling",
+    "series": "Harry Potter #4",
+    "rating": 4,
+    "comment": ""
+  },
+  {
+    "title": "Harry Potter and the Philosopher’s Stone",
+    "author": "J.K. Rowling",
+    "series": "Harry Potter #1",
+    "rating": 4,
+    "comment": ""
+  },
+  {
+    "title": "Harry Potter and the Prisoner of Azkaban",
+    "author": "J.K. Rowling",
+    "series": "Harry Potter #3",
+    "rating": 4,
+    "comment": ""
+  },
+  {
+    "title": "Heart the Lover",
+    "author": "Lily King",
+    "comment": ""
+  },
+  {
+    "title": "The Housemaid",
+    "author": "Freida McFadden",
+    "series": "The Housemaid #1",
+    "rating": 4,
+    "comment": ""
+  },
+  {
+    "title": "The Housemaid Is Watching",
+    "author": "Freida McFadden",
+    "series": "The Housemaid #3",
+    "comment": ""
+  },
+  {
+    "title": "The Housemaid’s Secret",
+    "author": "Freida McFadden",
+    "series": "The Housemaid #2",
+    "rating": 5,
+    "comment": ""
+  },
+  {
+    "title": "How to Win Friends & Influence People",
+    "author": "Dale Carnegie",
+    "rating": 4,
+    "comment": ""
+  },
+  {
+    "title": "I Who Have Never Known Men",
+    "author": "Jacqueline Harpman",
+    "comment": ""
+  },
+  {
+    "title": "It Ends with Us",
+    "author": "Colleen Hoover",
+    "rating": 4,
+    "comment": ""
+  },
+  {
+    "title": "The Kite Runner",
+    "author": "Khaled Hosseini",
+    "rating": 5,
+    "comment": ""
+  },
+  {
+    "title": "Me Before You",
+    "author": "Jojo Moyes",
+    "rating": 4,
+    "comment": ""
+  },
+  {
+    "title": "My Dark Vanessa",
+    "author": "Kate Elizabeth Russell",
+    "comment": ""
+  },
+  {
+    "title": "My Husband",
+    "author": "Maud Ventura",
+    "rating": 4,
+    "comment": ""
+  },
+  {
+    "title": "Never Lie",
+    "author": "Freida McFadden",
+    "rating": 3,
+    "comment": ""
+  },
+  {
+    "title": "Normal People",
+    "author": "Sally Rooney",
+    "rating": 5,
+    "comment": ""
+  },
+  {
+    "title": "The Seven Husbands of Evelyn Hugo",
+    "author": "Taylor Jenkins Reid",
+    "rating": 4,
+    "comment": ""
+  },
+  {
+    "title": "Sharp Objects",
+    "author": "Gillian Flynn",
+    "rating": 5,
+    "comment": ""
+  },
+  {
+    "title": "A Short Stay in Hell",
+    "author": "Steven L. Peck",
+    "rating": 4,
+    "comment": ""
+  },
+  {
+    "title": "The Silent Patient",
+    "author": "Alex Michaelides",
+    "rating": 4,
+    "comment": ""
+  },
+  {
+    "title": "Strangers: A Memoir of Marriage",
+    "author": "Belle Burden",
+    "rating": 5,
+    "comment": ""
+  },
+  {
+    "title": "Thinking, Fast and Slow",
+    "author": "Daniel Kahneman",
+    "rating": 4,
+    "comment": ""
+  },
+  {
+    "title": "Tuesdays with Morrie",
+    "author": "Mitch Albom",
+    "comment": ""
+  },
+  {
+    "title": "Yellowface",
+    "author": "R.F. Kuang",
+    "rating": 4,
+    "comment": ""
+  }
+]

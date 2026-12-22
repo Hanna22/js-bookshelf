@@ -1,0 +1,39 @@
+{
+  "env": {
+    "TZ": "UTC"
+  },
+  "attribution": {
+    "commit": "",
+    "pr": ""
+  },
+  "permissions": {
+    "allow": [
+      "Bash(npm ci)",
+      "Bash(npm test)",
+      "Bash(npm run verify)",
+      "Bash(npm run privacy)",
+      "Bash(npm run build)",
+      "Bash(npm run test:e2e)",
+      "Bash(npm run books:sync)",
+      "Bash(git status)",
+      "Bash(git add *)",
+      "Bash(git commit *)",
+      "Bash(git push origin main)",
+      "WebSearch",
+      "WebFetch(domain:openlibrary.org)",
+      "WebFetch(domain:covers.openlibrary.org)",
+      "WebFetch(domain:www.googleapis.com)",
+      "WebFetch(domain:itunes.apple.com)"
+    ],
+    "deny": [
+      "Bash(sudo *)",
+      "Bash(git push --force *)",
+      "Bash(git push -f *)",
+      "Bash(gh repo delete *)",
+      "Bash(gh repo edit *)",
+      "Read(./.private-words)",
+      "Bash(git push --no-verify *)",
+      "Bash(git config *)"
+    ]
+  }
+}

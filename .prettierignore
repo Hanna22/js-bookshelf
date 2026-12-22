@@ -1,0 +1,7 @@
+dist
+package-lock.json
+public
+test-results
+playwright-report
+.screenshots
+.cache

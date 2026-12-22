@@ -1,0 +1,3 @@
+#!/usr/bin/env bash
+# Last gate before anything becomes public.
+exec npm run --silent privacy -- --commits

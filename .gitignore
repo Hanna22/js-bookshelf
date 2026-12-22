@@ -1,0 +1,19 @@
+node_modules/
+dist/
+.cache/
+test-results/
+playwright-report/
+.screenshots/
+.DS_Store
+*.log
+.env*
+.claude/settings.local.json
+
+# Never publish: private notes, exports and the list of words to guard
+.private-words
+MORNING.md
+PROGRESS.md
+*.pdf
+*.csv
+*.docx
+*.xlsx
