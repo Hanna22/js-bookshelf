@@ -57,7 +57,8 @@
     "title": "The Diary of a Young Girl",
     "author": "Anne Frank",
     "rating": 3,
-    "comment": ""
+    "comment": "",
+    "isbn": "9780141971667"
   },
   {
     "title": "Eleanor & Park",
@@ -113,21 +114,24 @@
     "author": "J.K. Rowling",
     "series": "Harry Potter #4",
     "rating": 4,
-    "comment": ""
+    "comment": "",
+    "isbn": "9780747550990"
   },
   {
     "title": "Harry Potter and the Philosopher’s Stone",
     "author": "J.K. Rowling",
     "series": "Harry Potter #1",
     "rating": 4,
-    "comment": ""
+    "comment": "",
+    "isbn": "9780747532699"
   },
   {
     "title": "Harry Potter and the Prisoner of Azkaban",
     "author": "J.K. Rowling",
     "series": "Harry Potter #3",
     "rating": 4,
-    "comment": ""
+    "comment": "",
+    "isbn": "0747546290"
   },
   {
     "title": "Heart the Lover",
@@ -145,7 +149,8 @@
     "title": "The Housemaid Is Watching",
     "author": "Freida McFadden",
     "series": "The Housemaid #3",
-    "comment": ""
+    "comment": "",
+    "isbn": "9781464221132"
   },
   {
     "title": "The Housemaid’s Secret",
@@ -158,7 +163,8 @@
     "title": "How to Win Friends & Influence People",
     "author": "Dale Carnegie",
     "rating": 4,
-    "comment": ""
+    "comment": "",
+    "isbn": "9781785044229"
   },
   {
     "title": "I Who Have Never Known Men",

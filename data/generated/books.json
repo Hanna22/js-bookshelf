@@ -1,0 +1,716 @@
+[
+  {
+    "id": "the-alchemist",
+    "isbn": null,
+    "pages": null,
+    "blurb": "This story, dazzling in its powerful simplicity and soul-stirring wisdom, is about an Andalusian shepherd boy named Santiago who travels on a profound spiritual journey from his homeland in Spain to the Egyptian desert in search of a treasure buried near the Pyramids.",
+    "blurbSource": "apple",
+    "coverSource": "apple",
+    "coverSize": {
+      "width": 397,
+      "height": 600
+    },
+    "colours": {
+      "background": "#eb5e24",
+      "text": "#1e1814",
+      "accent": "#f1b623"
+    }
+  },
+  {
+    "id": "atomic-habits",
+    "isbn": "9781847941831",
+    "pages": 323,
+    "blurb": "Transform your life with tiny changes in behaviour, starting now. People think that when you want to change your life, you need to think big. But world-renowned habits expert James Clear has discovered another way. He knows that real change comes from the compound effect of hundreds of small decisions: doing two push-ups a day, waking up five minutes early, or holding a single short phone call. He calls them atomic habits. In this ground-breaking book, Clear reveals exactly how these minuscule changes can grow into such life-altering outcomes.",
+    "blurbSource": "apple",
+    "coverSource": "apple",
+    "coverSize": {
+      "width": 390,
+      "height": 600
+    },
+    "colours": {
+      "background": "#fefcf3",
+      "text": "#66615a",
+      "accent": "#caa97b"
+    }
+  },
+  {
+    "id": "beautiful-world-where-are-you",
+    "isbn": "9780374605438",
+    "pages": 352,
+    "blurb": "Alice, a novelist, meets Felix, who works in a warehouse, and asks him if he’d like to travel to Rome with her. In Dublin, her best friend, Eileen, is getting over a break-up, and slips back into flirting with Simon, a man she has known since childhood. Alice, Felix, Eileen, and Simon are still young—but life is catching up with them. They desire each other, they delude each other, they get together, they break apart. They have sex, they worry about sex, they worry about their friendships and the world they live in. Are they standing in the last lighted room before the darkness, bearing witness to something? Will they find a way to believe in a beautiful world?",
+    "blurbSource": "apple",
+    "coverSource": "apple",
+    "coverSize": {
+      "width": 395,
+      "height": 600
+    },
+    "colours": {
+      "background": "#75bad7",
+      "text": "#131a1c",
+      "accent": "#e9d19a"
+    }
+  },
+  {
+    "id": "cleopatra-and-frankenstein",
+    "isbn": "9780008421793",
+    "pages": 384,
+    "blurb": "New York is slipping from Cleo’s grasp. Sure, she’s at a different party every other night, but she barely knows anyone. Her student visa is running out, and she doesn’t even have money for cigarettes. But then she meets Frank. Twenty years older, Frank's life is full of all the success and excess that Cleo's lacks. He offers her the chance to be happy, the freedom to paint, and the opportunity to apply for a green card. She offers him a life imbued with beauty and art—and, hopefully, a reason to cut back on his drinking. He is everything she needs right now.",
+    "blurbSource": "apple",
+    "coverSource": "apple",
+    "coverSize": {
+      "width": 390,
+      "height": 600
+    },
+    "colours": {
+      "background": "#fefefe",
+      "text": "#18239f",
+      "accent": "#d0b59f"
+    }
+  },
+  {
+    "id": "the-compound",
+    "isbn": "9780008710088",
+    "pages": 314,
+    "blurb": "You wake up in a compound in the middle of the desert, with nine other women. All of you are young, beautiful, and keen to escape the catastrophe of the outside world. Cameras broadcast your every move to millions of reality TV fans. Soon, ten men will arrive on foot – if they survive the journey. What will you do to win? And what happens to the losers?",
+    "blurbSource": "apple",
+    "coverSource": "apple",
+    "coverSize": {
+      "width": 391,
+      "height": 600
+    },
+    "colours": {
+      "background": "#7cbdd8",
+      "text": "#2f3a3e",
+      "accent": "#f1e97c"
+    }
+  },
+  {
+    "id": "conversations-with-friends",
+    "isbn": "9780451499059",
+    "pages": 315,
+    "blurb": "Frances is a coolheaded and darkly observant young woman, vaguely pursuing a career in writing while studying in Dublin. Her best friend is the beautiful and endlessly self-possessed Bobbi. At a local poetry performance one night, they meet a well-known photographer, and as the girls are then gradually drawn into her world, Frances is reluctantly impressed by the older woman’s sophisticated home and handsome husband, Nick. But however amusing Frances and Nick’s flirtation seems at first, it begins to give way to a strange—and then painful—intimacy. Written with gemlike precision and marked by a sly sense of humor, Conversations with Friends is wonderfully alive to the pleasures and dangers of youth, and the messy edges of female friendship.",
+    "blurbSource": "apple",
+    "coverSource": "apple",
+    "coverSize": {
+      "width": 390,
+      "height": 600
+    },
+    "colours": {
+      "background": "#fdc505",
+      "text": "#1e1814",
+      "accent": "#c9862f"
+    }
+  },
+  {
+    "id": "the-correspondent",
+    "isbn": "9780593798430",
+    "pages": 360,
+    "blurb": "Filled with knowledge that only comes from a life fully lived, The Correspondent is a gem of a novel about the power of finding solace in literature and connection with people we might never meet in person. It is about the hubris of youth and the wisdom of old age, and the mistakes and acts of kindness that occur during a lifetime. Sybil Van Antwerp has throughout her life used letters to make sense of the world and her place in it.",
+    "blurbSource": "apple",
+    "coverSource": "apple",
+    "coverSize": {
+      "width": 399,
+      "height": 600
+    },
+    "colours": {
+      "background": "#efede8",
+      "text": "#1e1814",
+      "accent": "#ccb445"
+    }
+  },
+  {
+    "id": "daddy-issues-a-memoir",
+    "isbn": null,
+    "pages": null,
+    "blurb": "An unflinching memoir from Sofia Franklyn, cocreator of the hit podcast Call Her Daddy, offering an explosive story of power, friendship, reclamation and surviving yourself. Long before the internet was watching, Sofia Franklyn learned to disappear. Dysfunction was normal and escape was instinct. New York City offered reinvention, and there she met Alex Cooper. They moved quickly: roommates, best friends, business partners. Call Her Daddy became a phenomenon overnight, evolving into a cultural force and transforming its hosts into avatars of a moment and then into targets. But at the height of the show’s early success, their relationship imploded. In hindsight, the warning signs were everywhere. Secrets, omissions, things left unsaid.",
+    "blurbSource": "apple",
+    "coverSource": "apple",
+    "coverSize": {
+      "width": 390,
+      "height": 600
+    },
+    "colours": {
+      "background": "#f5f6ef",
+      "text": "#3d3221",
+      "accent": "#be7888"
+    }
+  },
+  {
+    "id": "the-defining-decade",
+    "isbn": "9780446561761",
+    "pages": 257,
+    "blurb": "Contemporary culture tells us the twenty-something years don’t matter. Clinical psychologist Dr Meg Jay argues that this could not be further from the truth. The Defining Decade weaves the latest science of the twenty-something years with real-life stories to show us how work, relationships, identity and even the brain can change more during this decade than at any other time in adulthood. Smart, compassionate and constructive, The Defining Decade is a practical guide to making the most of the years we cannot afford to miss.",
+    "blurbSource": "apple",
+    "coverSource": "apple",
+    "coverSize": {
+      "width": 377,
+      "height": 600
+    },
+    "colours": {
+      "background": "#3dc530",
+      "text": "#132711",
+      "accent": "#90d68a"
+    }
+  },
+  {
+    "id": "the-diary-of-a-young-girl",
+    "isbn": "9780141971667",
+    "pages": 432,
+    "blurb": "In the summer of 1942, fleeing the horrors of the Nazi occupation, Anne Frank and her family were forced into hiding in the back of an Amsterdam warehouse. Aged thirteen, Anne kept a diary of her time in the secret annexe. She movingly revealed how the eight people living under these extraordinary conditions coped with hunger, the daily threat of discovery and death and isolation from the outside world.",
+    "blurbSource": "apple",
+    "coverSource": "open-library",
+    "coverSize": {
+      "width": 306,
+      "height": 500
+    },
+    "colours": {
+      "background": "#dbd4c4",
+      "text": "#141516",
+      "accent": "#92554d"
+    }
+  },
+  {
+    "id": "eleanor-and-park",
+    "isbn": "9781250012579",
+    "pages": 336,
+    "blurb": "Eleanor is the new girl in town, and she's never felt more alone. All mismatched clothes, mad red hair and chaotic home life, she couldn't stick out more if she tried. Then she takes the seat on the bus next to Park. Quiet, careful and - in Eleanor's eyes - impossibly cool, Park's worked out that flying under the radar is the best way to get by. Slowly, steadily, through late-night conversations and an ever-growing stack of mix tapes, Eleanor and Park fall in love. They fall in love the way you do the first time, when you're 16, and you have nothing and everything to lose.",
+    "blurbSource": "apple",
+    "coverSource": "apple",
+    "coverSize": {
+      "width": 387,
+      "height": 600
+    },
+    "colours": {
+      "background": "#ece042",
+      "text": "#1e1814",
+      "accent": "#b6944f"
+    }
+  },
+  {
+    "id": "fallow",
+    "isbn": "9780374621148",
+    "pages": 336,
+    "blurb": "Natalie has no skills or ambitions. The clock ticks away at the call centre where she works, while she tries to ignore the pain in her jaw. She has no dental insurance. Then, a mysterious flyer leads her to The Company. Natalie turns out to be the perfect candidate for their in-house surrogacy program. The job: deliver seven healthy babies in ten years. Suddenly, her every need is met. And during what Natalie comes to call her ‘fallow’ periods, she enjoys uncomplicated hedonism and gets drunk to endless games of Would You Rather. But as Natalie nears the end of her contract, she carries a child for Jackie, who pulls her into a different kind of social experiment altogether.",
+    "blurbSource": "apple",
+    "coverSource": "apple",
+    "coverSize": {
+      "width": 390,
+      "height": 600
+    },
+    "colours": {
+      "background": "#e6d5a3",
+      "text": "#372a20",
+      "accent": "#089cc4"
+    }
+  },
+  {
+    "id": "the-fault-in-our-stars",
+    "isbn": "9780142424179",
+    "pages": 316,
+    "blurb": "I fell in love the way you fall asleep: slowly, then all at once. Despite the tumour-shrinking medical miracle that has bought her a few years, Hazel has never been anything but terminal, her final chapter inscribed upon diagnosis. But when a gorgeous plot twist named Augustus Waters suddenly appears at Cancer Kid Support Group, Hazel's story is about to be completely rewritten. Insightful, bold, irreverent, and raw, The Fault in Our Stars brilliantly explores the funny, thrilling, and tragic business of being alive and in love.",
+    "blurbSource": "apple",
+    "coverSource": "apple",
+    "coverSize": {
+      "width": 392,
+      "height": 600
+    },
+    "colours": {
+      "background": "#249fd3",
+      "text": "#040404",
+      "accent": "#fbfadc"
+    }
+  },
+  {
+    "id": "fruit-fly",
+    "isbn": "9798892426374",
+    "pages": null,
+    "blurb": "Go gay. Go sad. Go dark. A washed-up author will stop at nothing to claw her way back to relevancy—even if it means appropriating a young gay man’s tragic story. Enter Leo. He’s a struggling addict sleeping under bridges and trading sex for survival. He’s vulnerable. He’s enigmatic. He’s exactly what Mallory has been looking for. But as secrets threaten to unravel more than just her career, Mallory must decide how far she will go to pen the perfect story.",
+    "blurbSource": "apple",
+    "coverSource": "apple",
+    "coverSize": {
+      "width": 400,
+      "height": 600
+    },
+    "colours": {
+      "background": "#78bc42",
+      "text": "#273818",
+      "accent": "#f05823"
+    }
+  },
+  {
+    "id": "a-game-of-thrones",
+    "isbn": null,
+    "pages": 801,
+    "blurb": "Summers span decades. Winter can last a lifetime. And the struggle for the Iron Throne has begun. As Warden of the north, Lord Eddard Stark counts it a curse when King Robert bestows on him the office of the Hand. His honour weighs him down at court where a true man does what he will, not what he must … and a dead enemy is a thing of beauty. The old gods have no power in the south, Stark’s family is split and there is treachery at court. Worse, the vengeance-mad heir of the deposed Dragon King has grown to maturity in exile in the Free Cities. He claims the Iron Throne.",
+    "blurbSource": "apple",
+    "coverSource": "apple",
+    "coverSize": {
+      "width": 391,
+      "height": 600
+    },
+    "colours": {
+      "background": "#221f17",
+      "text": "#ab8f63",
+      "accent": "#725f40"
+    }
+  },
+  {
+    "id": "the-girl-on-the-train",
+    "isbn": "9781784161750",
+    "pages": 360,
+    "blurb": "Rachel catches the same commuter train every morning. She knows it will wait at the same signal each time, overlooking a row of back gardens. She's even started to feel like she knows the people who live in one of the houses. 'Jess and Jason', she calls them. Their life - as she sees it - is perfect. If only Rachel could be that happy. And then she sees something shocking. It's only a minute until the train moves on, but it's enough. Now everything's changed. Now Rachel has a chance to become a part of the lives she's only watched from afar. Now they'll see; she's much more than just the girl on the train...",
+    "blurbSource": "apple",
+    "coverSource": "apple",
+    "coverSize": {
+      "width": 384,
+      "height": 600
+    },
+    "colours": {
+      "background": "#020202",
+      "text": "#ccc5ba",
+      "accent": "#7d6e5b"
+    }
+  },
+  {
+    "id": "gone-girl",
+    "isbn": "9780307588364",
+    "pages": 475,
+    "blurb": "Who are you? What have we done to each other? These are the questions Nick Dunne finds himself asking on the morning of his fifth wedding anniversary, when his wife Amy suddenly disappears. The police suspect Nick. Amy's friends reveal that she was afraid of him, that she kept secrets from him. He swears it isn't true. A police examination of his computer shows strange searches. He says they weren't made by him. And then there are the persistent calls on his mobile phone. So what really did happen to Nick's beautiful wife?",
+    "blurbSource": "apple",
+    "coverSource": "apple",
+    "coverSize": {
+      "width": 392,
+      "height": 600
+    },
+    "colours": {
+      "background": "#f09b5d",
+      "text": "#473a2f",
+      "accent": "#f6d5b5"
+    }
+  },
+  {
+    "id": "happy-place",
+    "isbn": "9780593638446",
+    "pages": 400,
+    "blurb": "Two exes. One pact. Could this holiday change everything? Harriet and Wyn are the perfect couple - they go together like bread and butter, gin and tonic, Blake Lively and Ryan Reynolds. Every year, they take a holiday from their lives to drink far too much wine with their favourite people in the world. Except this year, they are lying through their teeth, because Harriet and Wyn broke up six months ago. And they still haven't told anyone. But the cottage is for sale, so this is the last time they'll all be here together. They can't bear to break their best friends' hearts so they'll fake it for one more week.",
+    "blurbSource": "apple",
+    "coverSource": "apple",
+    "coverSize": {
+      "width": 391,
+      "height": 600
+    },
+    "colours": {
+      "background": "#0acad4",
+      "text": "#1e1814",
+      "accent": "#fd2089"
+    }
+  },
+  {
+    "id": "harry-potter-and-the-goblet-of-fire",
+    "isbn": "9780747550990",
+    "pages": 672,
+    "blurb": "The Triwizard Tournament is to be held at Hogwarts. Only wizards who are over seventeen are allowed to enter - but that doesn't stop Harry dreaming that he will win the competition. Then at Hallowe'en, when the Goblet of Fire makes its selection, Harry is amazed to find his name is one of those that the magical cup picks out. He will face death-defying tasks, dragons and Dark wizards, but with the help of his best friends, Ron and Hermione, he might just make it through - alive!",
+    "blurbSource": "apple",
+    "coverSource": "open-library",
+    "coverSize": {
+      "width": 312,
+      "height": 500
+    },
+    "colours": {
+      "background": "#9d532f",
+      "text": "#f6eedc",
+      "accent": "#b51406"
+    }
+  },
+  {
+    "id": "harry-potter-and-the-philosophers-stone",
+    "isbn": "9780747532699",
+    "pages": 223,
+    "blurb": "Harry Potter lives hidden away in the cupboard under the stairs at Number Four, Privet Drive. When letters start arriving for him, they are swiftly confiscated by his cruel aunt and uncle. Then, on Harry’s eleventh birthday, a great giant of a man called Rubeus Hagrid bursts in with some astonishing news: Harry Potter is a wizard, and he has a place at Hogwarts School of Witchcraft and Wizardry. An incredible adventure is about to begin!",
+    "blurbSource": "apple",
+    "coverSource": "open-library",
+    "coverSize": {
+      "width": 333,
+      "height": 500
+    },
+    "colours": {
+      "background": "#b03a62",
+      "text": "#f6eedc",
+      "accent": "#c57166"
+    }
+  },
+  {
+    "id": "harry-potter-and-the-prisoner-of-azkaban",
+    "isbn": "0747546290",
+    "pages": 322,
+    "blurb": "When the Knight Bus crashes through the darkness and screeches to a halt in front of him, it's the start of another far from ordinary year at Hogwarts for Harry Potter. Sirius Black, escaped mass-murderer and follower of Lord Voldemort, is on the run - and they say he is coming after Harry. In his first ever Divination class, Professor Trelawney sees an omen of death in Harry's tea leaves... But perhaps most terrifying of all are the Dementors patrolling the school grounds, with their soul-sucking kiss...",
+    "blurbSource": "apple",
+    "coverSource": "open-library",
+    "coverSize": {
+      "width": 309,
+      "height": 500
+    },
+    "colours": {
+      "background": "#732c83",
+      "text": "#f6eedc",
+      "accent": "#bfad7f"
+    }
+  },
+  {
+    "id": "heart-the-lover",
+    "isbn": "9780802165176",
+    "pages": 256,
+    "blurb": "Our narrator understands good love stories – their secrets, their highs and free falls. But her greatest love story, the one she lived, never followed the rules. She was in her senior year of college when star students Sam and Yash swept her into an intoxicating world of academic fervour, rapid-fire banter and raucous card games. Their lives became quickly intertwined – with friendship but also with unpredictable passions and the intimations of first love. Decades later, she is a successful writer, living a comfortable life with her husband and children, when a surprise visit brings the past crashing into the present, forcing her to confront the decisions and deceptions of her youth.",
+    "blurbSource": "apple",
+    "coverSource": "apple",
+    "coverSize": {
+      "width": 391,
+      "height": 600
+    },
+    "colours": {
+      "background": "#fc5405",
+      "text": "#1e1814",
+      "accent": "#da0f52"
+    }
+  },
+  {
+    "id": "the-housemaid",
+    "isbn": "9780349132853",
+    "pages": 336,
+    "blurb": "Every day I clean the Winchesters' beautiful house top to bottom. I collect their daughter from school. And I cook a delicious meal for the whole family before heading up to eat alone in my tiny room on the top floor. I try to ignore how Nina makes a mess just to watch me clean it up. How she tells strange lies about her own daughter. And how her husband Andrew seems more broken every day. But as I look into Andrew's handsome brown eyes, so full of pain, it's hard not to imagine what it would be like to live Nina's life. The walk-in closet, the fancy car, the perfect husband.",
+    "blurbSource": "open-library",
+    "coverSource": "open-library",
+    "coverSize": {
+      "width": 333,
+      "height": 500
+    },
+    "colours": {
+      "background": "#0458a4",
+      "text": "#dcd062",
+      "accent": "#2a3779"
+    }
+  },
+  {
+    "id": "the-housemaid-is-watching",
+    "isbn": "9781464221132",
+    "pages": 398,
+    "blurb": "I used to clean other people’s houses—now, I can’t believe this home is actually mine. The charming kitchen, the quiet cul-de-sac, the huge yard where my kids can play. My husband and I saved for years to give our children the life they deserve. Even though I’m wary of our new neighbor Mrs. Lowell, when she invites us over for dinner it’s our chance to make friends. Her maid opens the door wearing a white apron, her hair in a tight bun. I know exactly what it’s like to be in her shoes. But her cold stare gives me chills… The Lowells’ maid isn’t the only strange thing on our street.",
+    "blurbSource": "open-library",
+    "coverSource": "open-library",
+    "coverSize": {
+      "width": 279,
+      "height": 445
+    },
+    "colours": {
+      "background": "#f5f4f4",
+      "text": "#9f3938",
+      "accent": "#92776b"
+    }
+  },
+  {
+    "id": "the-housemaids-secret",
+    "isbn": "9780349132617",
+    "pages": 352,
+    "blurb": "It's hard to find an employer who doesn't ask too many questions about my past. So I thank my lucky stars that the Garricks miraculously give me a job, cleaning their stunning penthouse with views across the city and preparing fancy meals in their shiny kitchen. I can work here for a while, stay quiet until I get what I want. It's almost perfect. But I still haven't met Mrs Garrick, or seen inside the guest bedroom. I'm sure I hear her crying. I notice spots of blood around the neck of her white nightgowns when I'm doing laundry. And one day I can't help but knock on the door.",
+    "blurbSource": "open-library",
+    "coverSource": "open-library",
+    "coverSize": {
+      "width": 327,
+      "height": 500
+    },
+    "colours": {
+      "background": "#d42526",
+      "text": "#ffffff",
+      "accent": "#a21d20"
+    }
+  },
+  {
+    "id": "how-to-win-friends-and-influence-people",
+    "isbn": "9781785044229",
+    "pages": 283,
+    "blurb": "Carnegie offers practical advice and techniques for how to get out of a mental rut and make life more rewarding. With its accessible, conversational style and practical advice, How To Win Friends and Influence People will help you to turn your relationships around and improve your interactions with everyone in your life.",
+    "blurbSource": "apple",
+    "coverSource": "open-library",
+    "coverSize": {
+      "width": 303,
+      "height": 500
+    },
+    "colours": {
+      "background": "#fefefe",
+      "text": "#1e1814",
+      "accent": "#6a8388"
+    }
+  },
+  {
+    "id": "i-who-have-never-known-men",
+    "isbn": null,
+    "pages": null,
+    "blurb": "Discover the haunting, heart-breaking post-apocalyptic tale of female friendship and intimacy set in a deserted world. Deep underground, thirty-nine women are kept in isolation in a cage. Above ground, a world awaits. Has it been abandoned? Devastated by a virus? Watched over by guards, the women have no memory of how they got there, no notion of time, and only vague recollection of their lives before. But, as the burn of electric light merges day into night and numberless years pass, a young girl - the fortieth prisoner - sits alone an outcast in the corner.",
+    "blurbSource": "apple",
+    "coverSource": "apple",
+    "coverSize": {
+      "width": 391,
+      "height": 600
+    },
+    "colours": {
+      "background": "#f5f0d7",
+      "text": "#191919",
+      "accent": "#c2936c"
+    }
+  },
+  {
+    "id": "it-ends-with-us",
+    "isbn": "9781398531734",
+    "pages": 384,
+    "blurb": "Lily has worked hard to leave her difficult past behind and build a new life in Boston. When she meets Ryle Kincaid, a brilliant and gorgeous neurosurgeon, everything seems too good to be true. Despite his aversion to relationships, Lily soon becomes the exception to his ‘no dating’ rule. But as their relationship deepens, she begins to question what made Ryle so determined to avoid love. Then Atlas Corrigan – Lily’s first love and a link to the past she left behind – suddenly reappears. And everything Lily has built with Ryle is threatened.",
+    "blurbSource": "apple",
+    "coverSource": "apple",
+    "coverSize": {
+      "width": 394,
+      "height": 600
+    },
+    "colours": {
+      "background": "#962d70",
+      "text": "#e8d3c7",
+      "accent": "#ac5c87"
+    }
+  },
+  {
+    "id": "the-kite-runner",
+    "isbn": "9781408806159",
+    "pages": 371,
+    "blurb": "Afghanistan, 1975: Twelve-year-old Amir is desperate to win the local kite-fighting tournament and his loyal friend Hassan promises to help him. But neither of the boys can foresee what will happen to Hassan that afternoon, an event that is to shatter their lives. After the Russians invade and the family is forced to flee to America, Amir realises that one day he must return to Afghanistan under Taliban rule to find the one thing that his new world cannot grant him: redemption.",
+    "blurbSource": "apple",
+    "coverSource": "apple",
+    "coverSize": {
+      "width": 391,
+      "height": 600
+    },
+    "colours": {
+      "background": "#c3e1f1",
+      "text": "#633f35",
+      "accent": "#8cb8da"
+    }
+  },
+  {
+    "id": "me-before-you",
+    "isbn": "9780670026609",
+    "pages": 492,
+    "blurb": "Lou Clark knows lots of things. She knows how many footsteps there are between the bus stop and home. She knows she likes working in The Buttered Bun teashop and she knows she might not love her boyfriend Patrick. What Lou doesn't know is she's about to lose her job or that knowing what's coming is what keeps her sane. Will Traynor knows his motorcycle accident took away his desire to live. He knows everything feels very small and rather joyless now and he knows exactly how he's going to put a stop to that.",
+    "blurbSource": "apple",
+    "coverSource": "apple",
+    "coverSize": {
+      "width": 392,
+      "height": 600
+    },
+    "colours": {
+      "background": "#b3d1f5",
+      "text": "#0c1011",
+      "accent": "#ef33b9"
+    }
+  },
+  {
+    "id": "my-dark-vanessa",
+    "isbn": "9780062983800",
+    "pages": 384,
+    "blurb": "Vanessa Wye was fifteen years old when she first had sex with her English teacher. She is now thirty-two and in the storm of allegations against powerful men in 2017, the teacher, Jacob Strane, has just been accused of sexual abuse by another former student. Vanessa is horrified by this news, because she is quite certain that the relationship she had with Strane wasn't abuse. It was love. She's sure of that. Forced to rethink her past, to revisit everything that happened, Vanessa has to redefine the great love story of her life – her great sexual awakening – as rape. Now she must deal with the possibility that she might be a victim, and just one of many.",
+    "blurbSource": "apple",
+    "coverSource": "apple",
+    "coverSize": {
+      "width": 391,
+      "height": 600
+    },
+    "colours": {
+      "background": "#f7c0a2",
+      "text": "#1e1814",
+      "accent": "#c1441b"
+    }
+  },
+  {
+    "id": "my-husband",
+    "isbn": null,
+    "pages": null,
+    "blurb": "From the outside, she has an enviable life: a successful career, stunning looks, a beautiful house in the suburbs, two healthy children, and most importantly, an ideal husband. After fifteen years together, she is still besotted with him. But she's never quite sure that her passion is reciprocated. Determined to keep their relationship perfect, she meticulously prepares for every encounter they have, always taking care to make her actions seem effortless. She watches him attentively, charting every mistake and punishing him accordingly to help him improve. And she tests him - setting traps to make sure that he still loves her just as much as he did when they first met.",
+    "blurbSource": "apple",
+    "coverSource": "apple",
+    "coverSize": {
+      "width": 388,
+      "height": 600
+    },
+    "colours": {
+      "background": "#f04e27",
+      "text": "#1e1814",
+      "accent": "#bd322a"
+    }
+  },
+  {
+    "id": "never-lie",
+    "isbn": "9781464221361",
+    "pages": 328,
+    "blurb": "Newlyweds Tricia and Ethan are searching for the house of their dreams. But when they visit the remote manor that once belonged to Dr. Adrienne Hale, a renowned psychiatrist who vanished without a trace four years earlier, a violent winter storm traps them at the estate… with no chance of escape until the blizzard comes to an end. In search of a book to keep her entertained until the snow abates, Tricia happens upon a secret room. One that contains audio transcripts from every single patient Dr. Hale has ever interviewed. As Tricia listens to the cassette tapes, she learns about the terrifying chain of events leading up to Dr. Hale’s mysterious disappearance.",
+    "blurbSource": "open-library",
+    "coverSource": "open-library",
+    "coverSize": {
+      "width": 313,
+      "height": 500
+    },
+    "colours": {
+      "background": "#0f0c0e",
+      "text": "#f3f1ea",
+      "accent": "#784f50"
+    }
+  },
+  {
+    "id": "normal-people",
+    "isbn": "9781785417290",
+    "pages": 304,
+    "blurb": "Connell and Marianne grew up in the same small town, but the similarities end there. At school, Connell is popular and well liked, while Marianne is a loner. But when the two strike up a conversation—awkward but electrifying—something life changing begins. A year later, they’re both studying at Trinity College in Dublin. Marianne has found her feet in a new social world while Connell hangs at the sidelines, shy and uncertain. Throughout their years at university, Marianne and Connell circle one another, straying toward other people and possibilities but always magnetically, irresistibly drawn back together.",
+    "blurbSource": "apple",
+    "coverSource": "apple",
+    "coverSize": {
+      "width": 390,
+      "height": 600
+    },
+    "colours": {
+      "background": "#63b03f",
+      "text": "#0b1914",
+      "accent": "#5d97c2"
+    }
+  },
+  {
+    "id": "the-seven-husbands-of-evelyn-hugo",
+    "isbn": "9781501139239",
+    "pages": 400,
+    "blurb": "Aging and reclusive Hollywood movie icon Evelyn Hugo is finally ready to tell the truth about her glamorous and scandalous life. But when she chooses unknown magazine reporter Monique Grant for the job, no one is more astounded than Monique herself. Why her? Why now? Monique is not exactly on top of the world. Her husband has left her, and her professional life is going nowhere. Regardless of why Evelyn has selected her to write her biography, Monique is determined to use this opportunity to jumpstart her career. Summoned to Evelyn’s luxurious apartment, Monique listens in fascination as the actress tells her story.",
+    "blurbSource": "apple",
+    "coverSource": "apple",
+    "coverSize": {
+      "width": 394,
+      "height": 600
+    },
+    "colours": {
+      "background": "#16682e",
+      "text": "#e8e2c4",
+      "accent": "#793423"
+    }
+  },
+  {
+    "id": "sharp-objects",
+    "isbn": "9780307341556",
+    "pages": 312,
+    "blurb": "When two girls are abducted and killed in Missouri, journalist Camille Preaker is sent back to her home town to report on the crimes. Long-haunted by a childhood tragedy and estranged from her mother for years, Camille suddenly finds herself installed once again in her family's mansion, reacquainting herself with her distant mother and the half-sister she barely knows - a precocious 13-year-old who holds a disquieting grip on the town. As Camille works to uncover the truth about these violent crimes, she finds herself identifying with the young victims - a bit too strongly. Clues keep leading to dead ends, forcing Camille to unravel the psychological puzzle of her own past to get at the story.",
+    "blurbSource": "apple",
+    "coverSource": "apple",
+    "coverSize": {
+      "width": 391,
+      "height": 600
+    },
+    "colours": {
+      "background": "#0380fd",
+      "text": "#081729",
+      "accent": "#115194"
+    }
+  },
+  {
+    "id": "a-short-stay-in-hell",
+    "isbn": "9780983748441",
+    "pages": 108,
+    "blurb": "An ordinary family man, geologist, and Mormon, Soren Johansson has always believed he'll be reunited with his loved ones after death in an eternal hereafter. Then, he dies. Soren wakes to find himself cast by a God he has never heard of into a Hell whose dimensions he can barely grasp: a vast library he can only escape from by finding the book that contains the story of his life. In this haunting existential novella, author, philosopher, and ecologist Steven L. Peck explores a subversive vision of eternity, taking the reader on a journey through the afterlife of a world where everything everyone believed in turns out to be wrong.",
+    "blurbSource": "apple",
+    "coverSource": "apple",
+    "coverSize": {
+      "width": 396,
+      "height": 600
+    },
+    "colours": {
+      "background": "#ae967f",
+      "text": "#1e1814",
+      "accent": "#c6b7a1"
+    }
+  },
+  {
+    "id": "the-silent-patient",
+    "isbn": null,
+    "pages": 352,
+    "blurb": "The Silent Patient is a shocking psychological thriller of a woman’s act of violence against her husband—and of the therapist obsessed with uncovering her motive. Alicia Berenson’s life is seemingly perfect. A famous painter married to an in-demand fashion photographer, she lives in a grand house with big windows overlooking a park in one of London’s most desirable areas. One evening her husband Gabriel returns home late from a fashion shoot, and Alicia shoots him five times in the face, and then never speaks another word. Alicia’s refusal to talk, or give any kind of explanation, turns a domestic tragedy into something far grander, a mystery that captures the public imagination and casts Alicia into notoriety.",
+    "blurbSource": "apple",
+    "coverSource": "apple",
+    "coverSize": {
+      "width": 395,
+      "height": 600
+    },
+    "colours": {
+      "background": "#e0ccb3",
+      "text": "#543a2b",
+      "accent": "#a46f58"
+    }
+  },
+  {
+    "id": "strangers-a-memoir-of-marriage",
+    "isbn": null,
+    "pages": null,
+    "blurb": "How do we go on when a loved one betrays us? On a chilly day in March of 2020, in the early days of the pandemic, Belle Burden’s husband of twenty years announced, with no prior warning, that he was leaving her. His decision shocked Belle to her core: she believed he was a happy man, a committed partner, and a devoted father to their three children. She thought he was a man who had settled into the life he had always wanted: a successful career, summers spent at their beloved home on Martha’s Vineyard, lots of tennis. Overnight, he transformed from her steady companion into a stranger.",
+    "blurbSource": "apple",
+    "coverSource": "apple",
+    "coverSize": {
+      "width": 373,
+      "height": 600
+    },
+    "colours": {
+      "background": "#faf3e5",
+      "text": "#403f43",
+      "accent": "#626ba3"
+    }
+  },
+  {
+    "id": "thinking-fast-and-slow",
+    "isbn": "9780385676519",
+    "pages": 528,
+    "blurb": "Daniel Kahneman takes us on a groundbreaking tour of the mind and explains the two systems that drive the way we think. System 1 is fast, intuitive, and emotional; System 2 is slower, more deliberative, and more logical. The impact of overconfidence on corporate strategies, the difficulties of predicting what will make us happy in the future, the profound effect of cognitive biases on everything from playing the stock market to planning our next vacation―each of these can be understood only by knowing how the two systems shape our judgments and decisions.",
+    "blurbSource": "open-library",
+    "coverSource": "apple",
+    "coverSize": {
+      "width": 390,
+      "height": 600
+    },
+    "colours": {
+      "background": "#f0ece7",
+      "text": "#1e1814",
+      "accent": "#766d62"
+    }
+  },
+  {
+    "id": "tuesdays-with-morrie",
+    "isbn": "9780733613388",
+    "pages": 199,
+    "blurb": "As a young man, Mitch Albom was lucky enough to meet a formative mentor: the beloved college professor Morrie Schwartz. Morrie was a wise and patient figure whose thoughtful advice helped his students navigate the world. Over the next twenty years, the two men lost touch and those precious insights faded. Then Mitch discovered Morrie was dying. Given an unexpected second chance to connect, he returned to Morrie's study every Tuesday, just as he had in college. Their rekindled friendship became one final 'class': lessons in how to live. Tuesdays with Morrie is the magical chronicle story of their final months together and a timeless meditation on life, love, loss and grief.",
+    "blurbSource": "apple",
+    "coverSource": "apple",
+    "coverSize": {
+      "width": 397,
+      "height": 600
+    },
+    "colours": {
+      "background": "#bd372d",
+      "text": "#edf9f2",
+      "accent": "#0b0536"
+    }
+  },
+  {
+    "id": "yellowface",
+    "isbn": "9780063250864",
+    "pages": 352,
+    "blurb": "When failed writer June Hayward witnesses her rival Athena Liu die in a freak accident, she sees her opportunity… and takes it. So what if it means stealing Athena’s final manuscript? So what if it means ‘borrowing’ her identity? And so what if the first lie is only the beginning… Finally, June has the fame she always deserved. But someone is about to expose her… What happens next is entirely everyone else's fault.",
+    "blurbSource": "apple",
+    "coverSource": "apple",
+    "coverSize": {
+      "width": 394,
+      "height": 600
+    },
+    "colours": {
+      "background": "#f7d303",
+      "text": "#5b4f10",
+      "accent": "#fcf7d3"
+    }
+  }
+]

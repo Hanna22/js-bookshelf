@@ -1,0 +1,137 @@
+[
+  [
+    {
+      "id": "the-alchemist"
+    },
+    {
+      "id": "normal-people"
+    },
+    {
+      "id": "the-kite-runner"
+    },
+    {
+      "id": "my-dark-vanessa"
+    },
+    {
+      "id": "beautiful-world-where-are-you"
+    },
+    {
+      "id": "a-short-stay-in-hell"
+    },
+    {
+      "id": "the-correspondent",
+      "faceOut": true
+    },
+    {
+      "id": "gone-girl"
+    },
+    {
+      "id": "never-lie"
+    },
+    {
+      "id": "me-before-you"
+    },
+    {
+      "id": "the-housemaid"
+    },
+    {
+      "id": "the-diary-of-a-young-girl"
+    },
+    {
+      "id": "happy-place"
+    },
+    {
+      "id": "harry-potter-and-the-prisoner-of-azkaban"
+    },
+    {
+      "id": "thinking-fast-and-slow"
+    }
+  ],
+  [
+    {
+      "id": "sharp-objects"
+    },
+    {
+      "id": "strangers-a-memoir-of-marriage"
+    },
+    {
+      "id": "a-game-of-thrones"
+    },
+    {
+      "id": "eleanor-and-park"
+    },
+    {
+      "id": "the-girl-on-the-train"
+    },
+    {
+      "id": "the-compound"
+    },
+    {
+      "id": "harry-potter-and-the-philosophers-stone"
+    },
+    {
+      "id": "heart-the-lover",
+      "faceOut": true
+    },
+    {
+      "id": "atomic-habits"
+    },
+    {
+      "id": "fruit-fly"
+    },
+    {
+      "id": "daddy-issues-a-memoir"
+    },
+    {
+      "id": "tuesdays-with-morrie"
+    },
+    {
+      "id": "the-housemaid-is-watching"
+    },
+    {
+      "id": "i-who-have-never-known-men"
+    }
+  ],
+  [
+    {
+      "id": "the-silent-patient"
+    },
+    {
+      "id": "harry-potter-and-the-goblet-of-fire"
+    },
+    {
+      "id": "fallow"
+    },
+    {
+      "id": "conversations-with-friends"
+    },
+    {
+      "id": "how-to-win-friends-and-influence-people"
+    },
+    {
+      "id": "my-husband"
+    },
+    {
+      "id": "the-seven-husbands-of-evelyn-hugo"
+    },
+    {
+      "id": "the-fault-in-our-stars"
+    },
+    {
+      "id": "it-ends-with-us"
+    },
+    {
+      "id": "yellowface"
+    },
+    {
+      "id": "the-defining-decade"
+    },
+    {
+      "id": "cleopatra-and-frankenstein",
+      "faceOut": true
+    },
+    {
+      "id": "the-housemaids-secret"
+    }
+  ]
+]
