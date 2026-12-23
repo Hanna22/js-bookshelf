@@ -14,6 +14,16 @@ test('every book is on the shelf, and the page never scrolls sideways', async ({
   expect(width).toBeLessThanOrEqual(visible);
 });
 
+test('the page loads without errors', async ({ page }) => {
+  const errors: string[] = [];
+  page.on('pageerror', (error) => errors.push(error.message));
+  page.on('console', (message) => {
+    if (message.type() === 'error') errors.push(message.text());
+  });
+  await page.reload({ waitUntil: 'networkidle' });
+  expect(errors).toEqual([]);
+});
+
 test('the lettering fits on every spine', async ({ page }) => {
   await page.evaluate(() => document.fonts.ready);
   const cramped = await page.locator('[data-book]:not([data-face-out])').evaluateAll((books) =>
