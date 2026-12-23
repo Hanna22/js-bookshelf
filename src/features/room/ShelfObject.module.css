@@ -1,0 +1,23 @@
+.object {
+  position: absolute;
+  top: calc(var(--floor) * var(--u));
+  left: calc(var(--x) * var(--u));
+  display: block;
+  transform: translateY(-100%);
+}
+
+.object svg {
+  display: block;
+  width: calc(var(--w) * var(--u));
+  height: auto;
+  overflow: visible;
+}
+
+.object :global(.glow) {
+  opacity: 0;
+  transition: opacity 0.7s ease;
+}
+
+.object[aria-pressed='true'] :global(.glow) {
+  opacity: 1;
+}

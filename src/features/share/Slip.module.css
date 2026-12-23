@@ -1,0 +1,41 @@
+.place {
+  position: fixed;
+  z-index: 10;
+  inset: auto 0 0;
+  display: flex;
+  justify-content: center;
+  pointer-events: none;
+}
+
+.slip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 18px;
+  align-items: center;
+  max-width: calc(100% - 32px);
+  padding: 9px 24px 12px;
+  background: var(--paper);
+  box-shadow: 0 -2px 14px rgb(15 7 2 / 45%);
+  color: var(--ink);
+  pointer-events: auto;
+  rotate: -0.5deg;
+  animation: slip-up 0.35s var(--settle) both;
+}
+
+.slip button {
+  min-height: 40px;
+  font-style: italic;
+  text-decoration: underline;
+  text-underline-offset: 0.25em;
+}
+
+.slip input {
+  width: min(320px, 70vw);
+  border-bottom: 1px solid var(--faded-ink);
+}
+
+@keyframes slip-up {
+  from {
+    transform: translateY(100%);
+  }
+}

@@ -25,10 +25,40 @@ const contentPolicy: Plugin = {
   ],
 };
 
+const DESCRIPTION = 'A shelf of books that J has read. Take one down, or rearrange them.';
+
+/** Chat apps need full addresses for a preview. The deploy provides the address of the site. */
+const linkPreview: Plugin = {
+  name: 'link-preview',
+  transformIndexHtml: () => {
+    const site = process.env.SITE_URL?.replace(/\/*$/, '/');
+    const properties = {
+      'og:type': 'website',
+      'og:title': 'J’s Bookshelf',
+      'og:description': DESCRIPTION,
+      ...(site && {
+        'og:url': site,
+        'og:image': new URL('preview.jpg', site).href,
+        'og:image:width': '1200',
+        'og:image:height': '630',
+        'og:image:alt': 'A wooden bookcase filled with books',
+      }),
+    };
+    return [
+      { tag: 'meta', attrs: { name: 'description', content: DESCRIPTION } },
+      { tag: 'meta', attrs: { name: 'twitter:card', content: 'summary_large_image' } },
+      ...Object.entries(properties).map(([property, content]) => ({
+        tag: 'meta',
+        attrs: { property, content },
+      })),
+    ];
+  },
+};
+
 export default defineConfig({
   // Relative asset paths, so the site works under any GitHub Pages repo name.
   base: './',
-  plugins: [react(), contentPolicy],
+  plugins: [react(), contentPolicy, linkPreview],
   test: {
     environment: 'jsdom',
     include: ['tests/unit/**/*.test.{ts,tsx}'],

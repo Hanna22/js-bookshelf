@@ -1,0 +1,67 @@
+.search {
+  position: relative;
+  display: flex;
+  align-items: center;
+  max-width: 230px;
+}
+
+/* A slot cut into the wood */
+.field {
+  width: 100%;
+  height: 34px;
+  padding: 0 12px 1px;
+  border-radius: 2px;
+  background: rgb(28 13 4 / 72%);
+  box-shadow:
+    inset 0 2px 5px rgb(10 4 0 / 75%),
+    0 1px 0 rgb(255 226 176 / 32%);
+  color: var(--cream);
+  font-size: 1.05rem;
+  appearance: none;
+}
+
+.field:focus-visible {
+  outline: 2px solid var(--brass);
+  outline-offset: 0;
+}
+
+.field::-webkit-search-cancel-button {
+  width: 14px;
+  height: 14px;
+  background:
+    linear-gradient(45deg, transparent 45%, var(--cream) 45% 55%, transparent 55%),
+    linear-gradient(-45deg, transparent 45%, var(--cream) 45% 55%, transparent 55%);
+  cursor: pointer;
+  appearance: none;
+}
+
+.field::placeholder {
+  color: #dcc7a2;
+  font-style: italic;
+  opacity: 1;
+}
+
+.nothing {
+  position: absolute;
+  top: calc(100% + 12px);
+  left: 0;
+  padding: 2px 12px 4px;
+  background: var(--paper);
+  box-shadow: 0 2px 6px rgb(15 7 2 / 50%);
+  color: var(--ink);
+  font-size: 1rem;
+  font-style: italic;
+  white-space: nowrap;
+}
+
+@media (max-width: 760px) {
+  .search {
+    max-width: none;
+  }
+
+  /* 16 px or more, or phones zoom in on focus. */
+  .field {
+    height: 38px;
+    font-size: 1.05rem;
+  }
+}

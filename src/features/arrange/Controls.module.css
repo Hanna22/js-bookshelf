@@ -1,0 +1,46 @@
+.actions {
+  display: flex;
+  gap: 24px;
+  justify-content: flex-end;
+}
+
+.actions button {
+  min-height: 44px;
+  color: var(--cream);
+  font-size: 1.1rem;
+  white-space: nowrap;
+  text-shadow: 0 -1px 0 rgb(15 7 2 / 70%);
+}
+
+.actions button:hover {
+  text-decoration: underline;
+  text-underline-offset: 0.3em;
+}
+
+.help {
+  color: var(--cream);
+  font-size: 1.05rem;
+  font-style: italic;
+  line-height: 1.15;
+  text-shadow: 0 -1px 0 rgb(15 7 2 / 70%);
+}
+
+.withTouch {
+  display: none;
+}
+
+@media (pointer: coarse) {
+  .withTouch {
+    display: inline;
+  }
+
+  .withMouse {
+    display: none;
+  }
+}
+
+@media (max-width: 760px) {
+  .actions {
+    gap: 16px;
+  }
+}

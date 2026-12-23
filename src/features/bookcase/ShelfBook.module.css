@@ -1,0 +1,76 @@
+.place {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: calc(var(--width) * var(--u));
+  height: calc(var(--height) * var(--u));
+}
+
+.book {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  transform: rotate(var(--lean));
+  transform-origin: 0 100%;
+  transition:
+    transform 0.32s var(--settle),
+    filter 0.32s ease;
+  -webkit-touch-callout: none;
+}
+
+/* The shadow a book throws on its neighbour and on the back of the case. */
+.book::before {
+  content: '';
+  position: absolute;
+  inset: calc(3 * var(--u)) calc(-5 * var(--u)) 0 calc(2 * var(--u));
+  border-radius: 2px;
+  background: linear-gradient(90deg, rgb(15 7 2 / 60%) 70%, transparent);
+}
+
+.book[data-face-out] {
+  transform: rotate(0deg);
+}
+
+.book[data-face-out]::before {
+  inset: calc(5 * var(--u)) calc(-6 * var(--u)) 0 calc(4 * var(--u));
+  box-shadow: 0 0 calc(9 * var(--u)) rgb(15 7 2 / 60%);
+  background: rgb(15 7 2 / 60%);
+}
+
+@media (hover: hover) {
+  .book:hover:not([data-arranging], [data-emphasis='dimmed']) {
+    transform: rotate(var(--lean)) translateY(calc(-7 * var(--u)));
+  }
+}
+
+.book:focus-visible {
+  z-index: 3;
+}
+
+.place:has(.book:focus-visible, .book[data-emphasis='found'], .book[data-held]) {
+  z-index: 3;
+}
+
+.book[data-emphasis='found'] {
+  transform: rotate(0deg) translateY(calc(-9 * var(--u))) scale(1.07);
+}
+
+.book[data-emphasis='dimmed'] {
+  filter: brightness(0.36) saturate(0.55);
+}
+
+.book[data-arranging] {
+  cursor: grab;
+  touch-action: manipulation;
+  user-select: none;
+}
+
+.book[data-held] {
+  transform: rotate(0deg) translateY(calc(-13 * var(--u))) scale(1.05);
+}
+
+.book[data-away] {
+  opacity: 0;
+  transition: none;
+}

@@ -1,0 +1,148 @@
+.cabinet {
+  --side: 24px;
+  position: relative;
+  width: min(100% - 48px, max(1064px, (100dvh - 150px) * 1.42 + 48px));
+  margin: 0 auto;
+}
+
+.cornice {
+  position: sticky;
+  z-index: 5;
+  top: 0;
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  gap: 20px;
+  height: 66px;
+  margin: 0 -13px;
+  padding: 0 30px 6px;
+  border-radius: 3px 3px 0 0;
+  background:
+    linear-gradient(
+      rgb(255 226 176 / 48%) 0 1px,
+      rgb(255 226 176 / 12%) 2px 7px,
+      rgb(20 9 2 / 42%) 8px,
+      transparent 12px 48px,
+      rgb(20 9 2 / 34%) 50px,
+      rgb(255 226 176 / 26%) 51px,
+      transparent 56px,
+      rgb(20 9 2 / 48%)
+    ),
+    url('../../assets/textures/wood.webp') 0 0 / 1000px 170px,
+    linear-gradient(var(--wood), var(--wood-dark));
+  box-shadow:
+    0 7px 12px rgb(15 7 2 / 55%),
+    0 2px 0 rgb(20 9 2 / 60%);
+}
+
+.plate {
+  grid-column: 2;
+  grid-row: 1;
+  position: relative;
+  padding: 6px 34px 7px;
+  border-radius: 2px;
+  background: linear-gradient(
+    165deg,
+    #f0d793 0,
+    #c79f52 30%,
+    #e8cb82 52%,
+    #ad8238 78%,
+    #d4b067 100%
+  );
+  box-shadow:
+    inset 0 0 0 1px rgb(80 50 10 / 45%),
+    inset 0 1px 1px 1px rgb(255 246 214 / 60%),
+    0 2px 4px rgb(15 7 2 / 60%);
+  color: #3a2508;
+  font-size: 1.32rem;
+  font-weight: 600;
+  line-height: 1.25;
+  letter-spacing: 0.05em;
+  white-space: nowrap;
+  text-shadow: 0 1px 0 rgb(255 240 200 / 65%);
+}
+
+/* Two brass screws */
+.plate::before,
+.plate::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  width: 8px;
+  height: 8px;
+  margin-top: -4px;
+  border-radius: 50%;
+  background:
+    linear-gradient(40deg, transparent 42%, #4d330d 42% 58%, transparent 58%),
+    radial-gradient(circle at 35% 30%, #f5e0a4, #8b6525);
+  box-shadow: 0 0 1px 1px rgb(60 36 6 / 40%);
+}
+
+.plate::before {
+  left: 12px;
+}
+
+.plate::after {
+  right: 12px;
+  rotate: 65deg;
+}
+
+.frame {
+  padding: 0 var(--side);
+  background:
+    linear-gradient(
+      90deg,
+      rgb(255 226 176 / 30%) 0 1px,
+      transparent 3px 19px,
+      rgb(20 9 2 / 55%) 24px,
+      transparent 24px
+    ),
+    linear-gradient(
+      270deg,
+      rgb(20 9 2 / 40%) 0 2px,
+      transparent 5px 19px,
+      rgb(255 226 176 / 24%) 22px,
+      rgb(20 9 2 / 45%) 24px,
+      transparent 24px
+    ),
+    url('../../assets/textures/wood.webp') 0 0 / 700px 300px,
+    linear-gradient(90deg, var(--wood), var(--wood-dark));
+  box-shadow: 14px 16px 34px rgb(30 20 8 / 50%);
+}
+
+.plinth {
+  height: 34px;
+  margin: 0 -8px;
+  background:
+    linear-gradient(rgb(255 226 176 / 45%) 0 1px, transparent 4px 60%, rgb(20 9 2 / 58%)),
+    url('../../assets/textures/wood.webp') 90px 60px / 900px 160px,
+    linear-gradient(var(--wood), var(--wood-dark));
+  box-shadow: 0 12px 16px rgb(10 4 0 / 65%);
+}
+
+@media (max-width: 760px) {
+  .cabinet {
+    --side: 11px;
+    width: calc(100% - 14px);
+  }
+
+  /* The name plate scrolls away and the controls stay within reach. */
+  .cornice {
+    top: -54px;
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-rows: 54px 48px;
+    gap: 0 10px;
+    height: 108px;
+    margin: 0 -4px;
+    padding: 0 14px 6px;
+  }
+
+  .plate {
+    grid-column: 1 / -1;
+    justify-self: center;
+  }
+
+  .plinth {
+    margin: 0 -4px;
+  }
+}

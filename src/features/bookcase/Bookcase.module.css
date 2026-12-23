@@ -1,0 +1,44 @@
+.shelves {
+  position: relative;
+  height: calc(var(--planks) * 257 * var(--u));
+}
+
+.opening {
+  position: relative;
+  height: calc(257 * var(--u));
+  background:
+    /* shadow of the plank above, and of the two sides */
+    linear-gradient(rgb(15 7 2 / 70%), rgb(15 7 2 / 18%) 22%, transparent 46%),
+    linear-gradient(90deg, rgb(15 7 2 / 60%), transparent 7% 93%, rgb(15 7 2 / 60%)),
+    linear-gradient(transparent 70%, rgb(15 7 2 / 26%)),
+    linear-gradient(rgb(98 60 33 / 52%) 0 0),
+    url('../../assets/textures/wood.webp') 0 0 / 1800px 440px,
+    var(--wood-inside);
+}
+
+.opening:nth-child(even) {
+  background-position:
+    0 0,
+    0 0,
+    0 0,
+    0 0,
+    340px 90px,
+    0 0;
+}
+
+/* The board: a lit top edge, the grain of the front, and the shade below it. */
+.plank {
+  position: absolute;
+  inset: auto 0 0;
+  height: calc(17 * var(--u));
+  background:
+    linear-gradient(
+      rgb(255 226 176 / 55%) 0 1px,
+      rgb(255 226 176 / 14%) 3px,
+      transparent 45%,
+      rgb(20 9 2 / 38%)
+    ),
+    url('../../assets/textures/wood.webp') 120px 30px / 760px 120px,
+    linear-gradient(var(--wood-light), var(--wood));
+  box-shadow: 0 calc(-3 * var(--u)) calc(5 * var(--u)) rgb(15 7 2 / 45%);
+}

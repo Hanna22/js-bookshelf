@@ -1,0 +1,14 @@
+.held {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  cursor: grabbing;
+  box-shadow: 0 16px 26px rgb(10 4 0 / 50%);
+  animation: lift 0.2s var(--settle) both;
+}
+
+@keyframes lift {
+  to {
+    transform: rotate(-2deg) scale(1.05);
+  }
+}

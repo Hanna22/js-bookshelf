@@ -1,0 +1,213 @@
+/* Sizes are in shelf units: --u is the length of one unit on this screen. */
+.spine {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  gap: calc(4 * var(--u));
+  padding: calc(9 * var(--u)) 0 calc(8 * var(--u));
+  overflow: hidden;
+  border-radius: calc(1.5 * var(--u)) calc(1.5 * var(--u)) 0 0;
+  background: var(--background);
+  color: var(--text);
+  user-select: none;
+}
+
+/* The rounding of the spine: light on the left of centre, shade at both hinges. */
+.spine::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    rgb(20 10 5 / 42%) 0,
+    rgb(20 10 5 / 12%) 7%,
+    rgb(255 248 230 / 18%) 20%,
+    rgb(255 248 230 / 10%) 38%,
+    rgb(20 10 5 / 6%) 66%,
+    rgb(20 10 5 / 28%) 92%,
+    rgb(20 10 5 / 50%) 100%
+  );
+  box-shadow: inset 0 calc(1 * var(--u)) 0 rgb(255 250 235 / 28%);
+}
+
+.spine[data-material='cloth']::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: url('../../assets/textures/cloth.webp') 0 0 / 96px;
+  opacity: 0.5;
+}
+
+.spine[data-material='gloss']::before {
+  content: '';
+  position: absolute;
+  inset: 0 58% 0 22%;
+  background: linear-gradient(90deg, transparent, rgb(255 255 255 / 30%), transparent);
+}
+
+.title,
+.author {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  writing-mode: vertical-rl;
+  text-orientation: sideways;
+  white-space: nowrap;
+  font-size: calc(var(--size) * var(--u));
+  line-height: 1;
+}
+
+.title {
+  flex: 1 1 auto;
+  align-items: center;
+  justify-content: center;
+  gap: calc(1.5 * var(--u));
+  font-weight: 600;
+}
+
+.author {
+  flex: 0 0 auto;
+  justify-content: center;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
+
+.line {
+  display: block;
+}
+
+.line::before,
+.mark::before {
+  content: attr(data-text);
+}
+
+.spine[data-uppercase] .title {
+  text-transform: uppercase;
+}
+
+.spine[data-typeface='garamond'] {
+  font-family: 'EB Garamond', serif;
+}
+.spine[data-typeface='oswald'] {
+  font-family: 'Oswald', sans-serif;
+}
+.spine[data-typeface='playfair'] {
+  font-family: 'Playfair Display', serif;
+}
+.spine[data-typeface='josefin'] {
+  font-family: 'Josefin Sans', sans-serif;
+}
+.spine[data-typeface='bebas'] {
+  font-family: 'Bebas Neue', sans-serif;
+}
+.spine[data-typeface='fraunces'] {
+  font-family: 'Fraunces', serif;
+}
+.spine[data-typeface='archivo'] {
+  font-family: 'Archivo Narrow', sans-serif;
+}
+
+.spine[data-typeface='garamond'] .title,
+.spine[data-typeface='archivo'] .title {
+  font-weight: 700;
+}
+.spine[data-typeface='oswald'] .title {
+  font-weight: 500;
+}
+.spine[data-typeface='bebas'] .title {
+  font-weight: 400;
+}
+
+.colophon,
+.mark {
+  position: relative;
+  z-index: 1;
+  flex: none;
+  width: calc(9 * var(--u));
+  height: calc(9 * var(--u));
+}
+
+.colophon {
+  border: calc(1.2 * var(--u)) solid currentColor;
+  border-radius: 50%;
+  opacity: 0.75;
+}
+
+.mark {
+  width: auto;
+  font-size: calc(12 * var(--u));
+  font-weight: 600;
+  line-height: calc(9 * var(--u));
+}
+
+.spine[data-design='plain'] .colophon {
+  border-radius: 1px;
+  transform: rotate(45deg) scale(0.75);
+}
+
+.spine[data-design='bands'] {
+  padding-block: calc(19 * var(--u)) calc(17 * var(--u));
+  background:
+    linear-gradient(var(--accent) 0 0) 0 calc(8 * var(--u)) / 100% calc(3 * var(--u)) no-repeat,
+    linear-gradient(var(--accent) 0 0) 0 calc(13 * var(--u)) / 100% calc(1 * var(--u)) no-repeat,
+    linear-gradient(var(--accent) 0 0) 0 calc(100% - 8 * var(--u)) / 100% calc(3 * var(--u))
+      no-repeat,
+    linear-gradient(var(--accent) 0 0) 0 calc(100% - 13 * var(--u)) / 100% calc(1 * var(--u))
+      no-repeat,
+    var(--background);
+}
+
+.spine[data-design='bands'] .colophon,
+.spine[data-design='frame'] .colophon {
+  display: none;
+}
+
+.spine[data-design='label'] .title {
+  flex: 0 1 auto;
+  width: 100%;
+  margin: auto 0;
+  padding: calc(7 * var(--u)) 0;
+  background: var(--text);
+  color: var(--background);
+  box-shadow:
+    0 0 0 calc(1 * var(--u)) var(--background),
+    0 0 0 calc(2 * var(--u)) var(--text);
+}
+
+.spine[data-design='block'] .author {
+  width: 100%;
+  margin-bottom: calc(-21 * var(--u));
+  padding: calc(7 * var(--u)) 0 calc(21 * var(--u));
+  background: var(--accent);
+  color: var(--on-accent);
+}
+.spine[data-design='block'] .colophon,
+.spine[data-design='block'] .mark {
+  color: var(--on-accent);
+}
+
+.spine[data-design='block'][data-author-first] .author {
+  margin: calc(-9 * var(--u)) 0 0;
+  padding: calc(9 * var(--u)) 0 calc(7 * var(--u));
+}
+.spine[data-design='block'][data-author-first] .colophon,
+.spine[data-design='block'][data-author-first] .mark {
+  color: inherit;
+}
+
+.spine[data-design='cap'] {
+  padding-top: calc(24 * var(--u));
+  background: linear-gradient(var(--accent) calc(16 * var(--u)), var(--background) 0);
+}
+
+.spine[data-design='frame'] {
+  padding-block: calc(13 * var(--u));
+  box-shadow:
+    inset 0 0 0 calc(4 * var(--u)) var(--background),
+    inset 0 0 0 calc(5 * var(--u)) var(--accent);
+}

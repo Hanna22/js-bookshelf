@@ -1,0 +1,100 @@
+@import './fonts.css';
+
+:root {
+  --serif: 'EB Garamond', Georgia, serif;
+  --hand: 'Caveat', cursive;
+
+  --cream: #f6eedc;
+  --paper: #f8f1e1;
+  --ink: #2b211a;
+  --faded-ink: #6a5646;
+
+  --wall: #a7a588;
+  --wall-shade: #827f64;
+  --skirting: #c9c4a8;
+  --floor: #6a4128;
+  --floor-dark: #452817;
+
+  --wood-light: #bb8450;
+  --wood: #9b6439;
+  --wood-dark: #74451f;
+  --wood-inside: #704527;
+  --wood-deep: #2f1a0c;
+  --brass: #c9a55c;
+
+  --settle: cubic-bezier(0.22, 0.9, 0.3, 1);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--wall-shade);
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  color: var(--ink);
+  font-family: var(--serif);
+  font-size: 1.125rem;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+p,
+ul {
+  margin: 0;
+  padding: 0;
+  font: inherit;
+}
+
+ul {
+  list-style: none;
+}
+
+button,
+input {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+
+:focus-visible {
+  outline: 3px solid #ffd98a;
+  outline-offset: 3px;
+  box-shadow: 0 0 0 3px #2f1a0c;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}
