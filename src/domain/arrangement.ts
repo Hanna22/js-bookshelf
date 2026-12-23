@@ -1,4 +1,4 @@
-import { z } from 'zod';
+import { z } from './schema';
 
 export interface ShelvedBook {
   id: string;

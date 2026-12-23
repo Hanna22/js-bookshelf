@@ -1,8 +1,5 @@
-import { z } from 'zod';
+import { z } from './schema';
 import { slugify } from './text';
-
-// Zod would otherwise try to compile code, which the content policy of the page forbids.
-z.config({ jitless: true });
 
 const filled = z.string().trim().min(1, 'must not be empty');
 
