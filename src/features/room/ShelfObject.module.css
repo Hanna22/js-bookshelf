@@ -21,3 +21,9 @@
 .object[aria-pressed='true'] :global(.glow) {
   opacity: 1;
 }
+
+/* What stands behind the mug can be reached through it. */
+.object > button ~ svg {
+  position: relative;
+  pointer-events: none;
+}

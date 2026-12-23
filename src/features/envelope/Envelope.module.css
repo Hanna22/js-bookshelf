@@ -1,0 +1,39 @@
+/* The tilted envelope is 69 units wide and stays within the 74 that the mug has to itself. */
+.envelope {
+  position: absolute;
+  bottom: calc(3.5 * var(--u));
+  left: calc(7 * var(--u));
+  width: calc(60 * var(--u));
+  height: calc(86 * var(--u));
+}
+
+.envelope svg {
+  width: 100%;
+  height: 100%;
+  filter: drop-shadow(
+    calc(2 * var(--u)) calc(1.5 * var(--u)) calc(2.5 * var(--u)) rgb(15 7 2 / 55%)
+  );
+  transform: rotate(6deg);
+  transition: transform 0.3s var(--settle);
+}
+
+.envelope:focus-visible {
+  outline: none;
+  box-shadow: none;
+}
+
+.envelope:focus-visible svg {
+  outline: calc(2 * var(--u)) solid #ffd98a;
+  outline-offset: var(--u);
+  transform: translateY(calc(-3 * var(--u))) rotate(6deg);
+}
+
+@media (hover: hover) {
+  .envelope:hover svg {
+    transform: translateY(calc(-3 * var(--u))) rotate(6deg);
+  }
+}
+
+.envelope[data-away] svg {
+  opacity: 0;
+}
