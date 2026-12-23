@@ -36,7 +36,7 @@
 }
 
 .field::placeholder {
-  color: #dcc7a2;
+  color: #f0dfbf;
   font-style: italic;
   opacity: 1;
 }
