@@ -48,6 +48,13 @@ describe('layOut', () => {
     expect(placed.filter(({ plank }) => plank === 1).length).toBeGreaterThan(2);
   });
 
+  it('puts the free space before an object at the end, also when one stands at the start', () => {
+    const plant: ShelfProp = { name: 'plant', shelf: 0, after: 0, width: 110 };
+    const cat: ShelfProp = { name: 'cat', shelf: 0, after: Infinity, width: 178 };
+    const { props } = layOut(shelf(5), shapes, [plant, cat], 1080);
+    expect(props.map(({ x }) => Math.round(x))).toEqual([8, 1080 - 8 - 178]);
+  });
+
   it('keeps an empty shelf', () => {
     expect(layOut([[], ...shelf(1)], shapes, [], 1080).planks).toEqual([0, 1]);
   });

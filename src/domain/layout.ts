@@ -14,7 +14,7 @@ const ROOM_TO_LEAN = 30;
 /** How much of the free space comes before an object that stands between books. */
 const BEFORE_OBJECT = 0.4;
 
-export type PropName = 'lamp' | 'plant' | 'mug';
+export type PropName = 'lamp' | 'plant' | 'mug' | 'cat';
 
 /** An object standing on a logical shelf, after a number of books. */
 export interface ShelfProp {
@@ -108,9 +108,8 @@ function wrap(items: Item[], width: number): Item[][] {
 
 /** Free space goes next to an object when there is one, and otherwise to the end of the plank. */
 function gapIndex(row: Item[]): number {
-  const prop = row.findIndex((item) => item.kind === 'prop');
-  if (prop < 0 || prop === 0) return row.length;
-  return prop;
+  const prop = row.findLastIndex((item) => item.kind === 'prop');
+  return prop > 0 ? prop : row.length;
 }
 
 function leaningOf(item: Item, before: Item | undefined, free: number) {

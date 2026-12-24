@@ -1,5 +1,6 @@
 import type { CSSProperties } from 'react';
 import type { PropName } from '../../domain/layout';
+import { Cat } from '../cat/Cat';
 import { Envelope } from '../envelope/Envelope';
 import { Lamp } from './Lamp';
 import { Mug } from './Mug';
@@ -14,7 +15,7 @@ interface Props {
   onLampClick: () => void;
 }
 
-/** Something that stands on a shelf between the books. The lamp is a switch, and an envelope stands behind the mug. */
+/** Something that stands on a shelf between the books. Behind the mug stands an envelope. */
 export function ShelfObject({ name, x, floor, evening, onLampClick }: Props) {
   const place = { '--x': x, '--floor': floor } as CSSProperties;
   if (name === 'lamp') {
@@ -34,9 +35,9 @@ export function ShelfObject({ name, x, floor, evening, onLampClick }: Props) {
   }
   return (
     <div className={styles.object} style={place}>
-      {name === 'plant' ? (
-        <Plant />
-      ) : (
+      {name === 'plant' && <Plant />}
+      {name === 'cat' && <Cat evening={evening} />}
+      {name === 'mug' && (
         <>
           <Envelope />
           <Mug />

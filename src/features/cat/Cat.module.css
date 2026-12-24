@@ -1,0 +1,235 @@
+.cat {
+  position: relative;
+  display: block;
+  width: calc(var(--w) * var(--u));
+  height: calc(150 * var(--u));
+}
+
+.cat svg {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.body {
+  transform-origin: 50% 98%;
+  animation: breathe 4.2s ease-in-out infinite;
+}
+
+.head {
+  transform-origin: 45% 70%;
+  animation: nod 4.2s ease-in-out 0.25s infinite;
+}
+
+.tail {
+  transform-origin: 80% 90%;
+  animation: flick 5.5s ease-in-out infinite;
+}
+
+.leftEar,
+.rightEar {
+  transform-origin: 50px 48px;
+  transition: transform 0.2s var(--settle);
+}
+
+.leftEar {
+  animation: twitch 7s ease-in-out infinite;
+}
+
+.look {
+  transform: translate(calc(var(--look-x, 0) * 4.5px), calc(var(--look-y, 0) * 2.5px));
+  transition: transform 0.12s ease-out;
+}
+
+.pupil {
+  transform-box: fill-box;
+  transform-origin: center;
+  transition: transform 0.5s ease;
+}
+
+.cat[data-evening] .pupil {
+  transform: scale(1.75, 1.05);
+}
+
+/* The lids hang low. A blink brings them all the way down. */
+.lid {
+  transition: transform 0.18s ease;
+  animation: blink 6.3s ease-in-out infinite;
+}
+
+.brows,
+.paw {
+  transition: transform 0.2s var(--settle);
+}
+
+.paw {
+  transform-origin: 57px 150px;
+}
+
+.shut,
+.arm,
+.smile,
+.hiss {
+  opacity: 0;
+}
+
+@media (hover: hover) {
+  .cat:hover:not([data-mood='purring']) .brows {
+    transform: translateY(2.5px);
+  }
+}
+
+.cat[data-mood='glaring'] .brows,
+.cat[data-mood='hissing'] .brows,
+.cat[data-mood='swatting'] .brows {
+  transform: translateY(3.5px);
+}
+
+.cat:is([data-mood='glaring'], [data-mood='hissing'], [data-mood='swatting']) .leftEar,
+.cat:is([data-mood='glaring'], [data-mood='hissing'], [data-mood='swatting']) .rightEar {
+  transform: rotate(-32deg);
+  animation: none;
+}
+
+.cat:is([data-mood='glaring'], [data-mood='hissing'], [data-mood='swatting']) .tail {
+  animation-duration: 0.7s;
+}
+
+.cat[data-mood='glaring'] .lid {
+  transform: translateY(3px);
+  animation: none;
+}
+
+.cat[data-mood='hissing'] .hiss {
+  opacity: 1;
+}
+
+.cat[data-mood='hissing'] .frown {
+  opacity: 0;
+}
+
+.cat[data-mood='hissing'] .lid {
+  transform: translateY(-1px);
+  animation: none;
+}
+
+.cat[data-mood='hissing'] .body {
+  animation: bristle 0.09s linear infinite alternate;
+}
+
+.cat[data-mood='hissing'] .head {
+  animation: lunge 1.5s var(--settle);
+}
+
+.cat[data-mood='swatting'] .paw {
+  animation: swat 0.42s ease-in-out 3;
+}
+
+.cat[data-mood='swatting'] .arm,
+.cat[data-mood='purring'] .shut {
+  opacity: 1;
+}
+
+.cat[data-mood='purring'] .eyes {
+  opacity: 0;
+}
+
+.cat[data-mood='purring'] .brows {
+  transform: translateY(-2.5px);
+}
+
+.cat[data-mood='purring'] .smile {
+  opacity: 1;
+}
+
+.cat[data-mood='purring'] .frown {
+  opacity: 0;
+}
+
+.cat[data-mood='purring'] .head {
+  animation: purr 0.11s linear infinite alternate;
+}
+
+@keyframes breathe {
+  50% {
+    transform: scale(1.012, 1.03);
+  }
+}
+
+@keyframes nod {
+  50% {
+    transform: translateY(-0.9%);
+  }
+}
+
+@keyframes flick {
+  0%,
+  40%,
+  100% {
+    transform: rotate(0deg);
+  }
+  55% {
+    transform: rotate(-9deg);
+  }
+  70% {
+    transform: rotate(4deg);
+  }
+  82% {
+    transform: rotate(-5deg);
+  }
+}
+
+@keyframes twitch {
+  0%,
+  88%,
+  94%,
+  100% {
+    transform: rotate(0deg);
+  }
+  91%,
+  97% {
+    transform: rotate(-13deg);
+  }
+}
+
+@keyframes blink {
+  0%,
+  93%,
+  100% {
+    transform: translateY(0);
+  }
+  96% {
+    transform: translateY(17px);
+  }
+}
+
+@keyframes bristle {
+  from {
+    transform: scale(1.05, 1.07) translateX(-0.4%);
+  }
+  to {
+    transform: scale(1.05, 1.07) translateX(0.4%);
+  }
+}
+
+@keyframes lunge {
+  15%,
+  75% {
+    transform: scale(1.09) translateY(2%);
+  }
+}
+
+@keyframes swat {
+  40% {
+    transform: translate(-16px, -34px) rotate(-20deg);
+  }
+}
+
+@keyframes purr {
+  from {
+    transform: translateX(-0.25%) rotate(-3deg);
+  }
+  to {
+    transform: translateX(0.25%) rotate(-3deg);
+  }
+}
