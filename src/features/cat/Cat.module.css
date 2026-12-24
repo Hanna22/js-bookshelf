@@ -22,7 +22,7 @@
 }
 
 .tail {
-  transform-origin: 80% 90%;
+  transform-origin: 90% 88%;
   animation: flick 5.5s ease-in-out infinite;
 }
 
@@ -63,7 +63,7 @@
 }
 
 .paw {
-  transform-origin: 57px 150px;
+  transform-origin: 59px 150px;
 }
 
 .shut,
@@ -87,7 +87,7 @@
 
 .cat:is([data-mood='glaring'], [data-mood='hissing'], [data-mood='swatting']) .leftEar,
 .cat:is([data-mood='glaring'], [data-mood='hissing'], [data-mood='swatting']) .rightEar {
-  transform: rotate(-32deg);
+  transform: rotate(-24deg);
   animation: none;
 }
 
@@ -169,13 +169,13 @@
     transform: rotate(0deg);
   }
   55% {
-    transform: rotate(-9deg);
+    transform: rotate(7deg);
   }
   70% {
-    transform: rotate(4deg);
+    transform: rotate(0deg);
   }
   82% {
-    transform: rotate(-5deg);
+    transform: rotate(4deg);
   }
 }
 
@@ -221,7 +221,7 @@
 
 @keyframes swat {
   40% {
-    transform: translate(-16px, -34px) rotate(-20deg);
+    transform: translate(-12px, -30px) rotate(-16deg);
   }
 }
 
